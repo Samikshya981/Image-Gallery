@@ -1,14 +1,14 @@
 # Image Gallery Web Application
 
-A responsive and visually appealing image gallery created using **HTML, CSS, and JavaScript**.  
-This project displays images in a structured grid layout with smooth interactions and a clean user interface.
+A responsive and categorized image gallery built using **HTML, CSS, and JavaScript**.  
+The project organizes images into different categories such as Animals, Cars, Food, Nature, Sports, and Technology, allowing a clean and structured visual experience.
 
 ## 📌 Features
-- Responsive image grid layout
-- Clean and modern UI
-- Smooth hover effects
-- Fully responsive design
-- Easy to customize and extend
+- Category-based image organization
+- Responsive gallery layout
+- Clean and simple user interface
+- Easy navigation between image categories
+- Lightweight and fast loading
 
 ## 🛠️ Technologies Used
 - HTML5
@@ -18,27 +18,37 @@ This project displays images in a structured grid layout with smooth interaction
 
 ## 📂 Project Structure
 image-gallery/
+├── assets/
+│ ├── All/
+│ ├── Animal/
+│ ├── cars/
+│ ├── Food/
+│ ├── Nature/
+│ ├── Sports/
+│ └── Technology/
 ├── index.html
-├── style.css
 ├── script.js
-├── images/
-│ ├── img1.jpg
-│ ├── img2.jpg
-│ └── img3.jpg
-└── screenshot.png
+└── style.css
+
+yaml
+Copy code
 
 ## ▶️ How to Run the Project
 1. Clone the repository:
-git clone https://github.com/Samikshya981/Image-Gallery.git
-e
+git clone  https://github.com/Samikshya981/Image-Gallery.git
+markdown
+Copy code
 2. Open the project folder
 3. Open `index.html` in any modern web browser
 
+## 📸 Output
+The application displays images grouped by categories with a responsive layout for better visual presentation across devices.
+
 ## 🚀 Future Enhancements
-- Lightbox / modal image preview
-- Image filtering by category
-- Lazy loading images
-- Smooth animations
+- Image filter buttons by category
+- Lightbox or modal image preview
+- Lazy loading for better performance
+- Smooth hover and transition effects
 
 ## 👩‍💻 Author
 **Samikshya Pattanaik**
