@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #eef9ff; /* SAME light color as section */
+}
+
+
+.wrapper {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #eef9ff;
+    border-radius: 30px;
+}
+
+/* FILTER */
+nav {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.item {
+    transition: all 0.25s ease;
+    padding: 10px 25px;
+    border-radius: 30px;
+    border: 2px solid #007bff;
+    color: #007bff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.item.active{
+    transform: scale(0.95);
+} 
+.item:hover {
+    background: #007bff;
+    color: white;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* .image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+} */
+
+.image {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.6s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 18px;
+    transition: 0.4s;
+}
+
+
+.image:hover {
+    transform: translateY(-6px);
+    transition: transform 0.3s ease;
+}
+
+.image.hide {
+    opacity: 0;
+    transform: scale(0.9);
+    pointer-events: none;
+}
+
+.image:hover img {
+    transform: scale(1.1);
+}
+
+/* HIDE / SHOW */
+.hide {
+    display: none;
+}
+
+/* PREVIEW */
+.preview-box {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    transition: transform 0.35s ease, opacity 0.35s ease;
+    width: 90%;
+    max-width: 700px;
+    background: white;
+    border-radius: 15px;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.4s;
+    z-index: 10;
+}
+
+.preview-box.show {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, -50%) scale(1);
+    
+}
+
+.preview-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+}
+
+.preview-header i {
+    cursor: pointer;
+    font-size: 22px;
+    color: red;
+}
+
+.preview-img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+}
+
+/* NAV BUTTONS */
+.nav-btns {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.nav-btns button {
+    border: none;
+    background: #007bff;
+    color: white;
+    padding: 10px 18px;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* SHADOW */
+.shadow {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 5;
+}
+
+.shadow.show {
+    display: block;
+}
