@@ -50,5 +50,3 @@ The application displays images grouped by categories with a responsive layout f
 - Lazy loading for better performance
 - Smooth hover and transition effects
 
-## 👩‍💻 Author
-**Samikshya Pattanaik**
